@@ -1,7 +1,4 @@
-## student notification: > **enhancement**
-### cancel student attendance
-
-### Teachers's features
+### Teacher's features
 1. Dashboard
 * Access Forum
 * Give Remarks
