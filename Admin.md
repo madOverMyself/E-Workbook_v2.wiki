@@ -1,6 +1,7 @@
 **Admin's features**
 
 ## enhancement: send verification link via email
+## _enhancement: seperate columns for initial and final usernames_
 # what if someone signs-up by giving wrong name?
 
 * Authorize sign-ups -> clicking on OK button
